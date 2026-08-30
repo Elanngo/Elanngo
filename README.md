@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning LangChain  
 
-- 💻 I’m doing an internship, contributing to feature development and performance optimization in a React Native application
+- 💻 I’m currently in associate software engineer role
 
 - ❓ Ask me about anything related to front end development  
   
