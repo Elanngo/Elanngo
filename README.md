@@ -13,7 +13,7 @@
 - ⚡ Fun fact: I am an open-source enthusiast
 
 
-- 📫 Reach me out at elanngo@disroot.org
+- 📫 Reach me out at elanngo.work@gmail.com
   
 
 <br/>  
